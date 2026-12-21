@@ -19,3 +19,5 @@ For citation counts, see [Google Scholar](https://scholar.google.com/citations?u
 
 ## Theses
 - **Learning and Combinatorial Optimization for Efficient Container Vessel Stowage Planning.** PhD thesis, IT University of Copenhagen, 2025. [pure.itu.dk](https://pure.itu.dk/en/publications/learning-and-combinatorial-optimization-for-efficient-container-v/)
+- **A Two-Stage Stochastic Mixed-Integer Program for Allocating Stock Items to Heterogeneous Warehouse Capacity: A Case Study.** MSc thesis, Eindhoven University of Technology, 2021. [research.tue.nl](https://research.tue.nl/nl/studentTheses/a-two-stage-stochastic-mixed-integer-program-for-allocating-stock/)
+- **Optimizing Preventive Maintenance of Electrical Operations in Airport Terminals.** BSc thesis, Amsterdam University of Applied Sciences, 2018.
