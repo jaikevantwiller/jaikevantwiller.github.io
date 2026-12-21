@@ -1,6 +1,6 @@
-title: "Homepage"
+title: "Jaike van Twiller"
 author: "Jaike van Twiller"
-description: "Personal Webpage"
+description: "Postdoctoral researcher in AI for operations research"
 permalink: /:title/
 lang: "en"
 excerpt_separator: "\n\n\n"
@@ -18,9 +18,10 @@ show_minimal: false             # remove all clutter
 # Menu                          # for available icons see https://fontawesome.com/v5/icons/
 
 navigation:                     # accepts {file, title, url, icon, sidebaricon}
+  - {title: "Publications", file: "publications.md"}
   - {title: "LinkedIn", url: "https://www.linkedin.com/in/jaike-van-twiller/"}
   - {title: "Pure", url: "https://pure.itu.dk/en/persons/jaike-van-twiller"}
-  - {title: "Google Scholar", url: "https://scholar.google.com/citations?user=UT1nU-sAAAAJ&hl=nl"}
+  - {title: "Google Scholar", url: "https://scholar.google.com/citations?user=UT1nU-sAAAAJ&hl=en"}
 
 external:                       # accepts {file, title, url, icon, sidebaricon}
   - {title: Mail, icon: envelope, url: "mailto:jaiv@itu.dk"}
