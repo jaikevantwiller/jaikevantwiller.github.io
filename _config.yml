@@ -18,15 +18,16 @@ show_minimal: false             # remove all clutter
 # Menu                          # for available icons see https://fontawesome.com/v5/icons/
 
 navigation:                     # accepts {file, title, url, icon, sidebaricon}
+  - {title: "Background", file: "background.md"}
   - {title: "Publications", file: "publications.md"}
   - {title: "Teaching", file: "teaching.md"}
 
 external:                       # accepts {file, title, url, icon, sidebaricon}
-  - {title: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/jaike-van-twiller/"}
-  - {title: Pure, icon: university, url: "https://pure.itu.dk/en/persons/jaike-van-twiller"}
   - {title: Google Scholar, icon: graduation-cap, url: "https://scholar.google.com/citations?user=UT1nU-sAAAAJ&hl=en"}
-  - {title: Mail, icon: envelope, url: "mailto:jaiv@itu.dk"}
+  - {title: Pure, icon: university, url: "https://pure.itu.dk/en/persons/jaike-van-twiller"}
+  - {title: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/jaike-van-twiller/"}
   - {title: Github, icon: github, url: "https://github.com/optimalpursuit"}
+  - {title: Mail, icon: envelope, url: "mailto:jaiv@itu.dk"}
   # - {title: Subscribe, icon: rss, url: "/feed.xml"}
 
 comments:

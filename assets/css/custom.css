@@ -1,0 +1,92 @@
+/* Maritime colour scheme and small decorations on top of the Contrast theme. */
+
+:root {
+  color-scheme: dark;
+  --ocean: light-dark(#0f6f8f, #5ec4e4);
+  --navy: #0c2340;
+  --foam: light-dark(#dcecf2, #0b1724);
+  --box-orange: #e8743b;
+  --box-teal: #1f9bbf;
+  --box-yellow: #f2b134;
+}
+
+body {
+  background: var(--foam);
+}
+
+/* Header: deep navy with a faint analytics chart and waves along the bottom edge */
+body > header {
+  position: relative;
+  overflow: hidden;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 30' preserveAspectRatio='none'%3E%3Cpath d='M0 14 C150 2 250 26 400 14 S650 2 800 14 S1050 26 1200 14 V30 H0 Z' fill='%235ec4e4' fill-opacity='.22'/%3E%3Cpath d='M0 20 C150 30 250 10 400 20 S650 30 800 20 S1050 10 1200 20 V30 H0 Z' fill='%235ec4e4' fill-opacity='.4'/%3E%3C/svg%3E") bottom / 100% 22px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 160' preserveAspectRatio='xMaxYMid slice'%3E %3Cg stroke='%235ec4e4' stroke-opacity='.10' stroke-width='1'%3E %3Cpath d='M0 40H600M0 80H600M0 120H600'/%3E %3Cpath d='M60 0V160M120 0V160M180 0V160M240 0V160M300 0V160M360 0V160M420 0V160M480 0V160M540 0V160'/%3E %3C/g%3E %3Cg fill='%235ec4e4' fill-opacity='.10'%3E %3Crect x='70' y='120' width='20' height='40'/%3E%3Crect x='130' y='104' width='20' height='56'/%3E %3Crect x='190' y='112' width='20' height='48'/%3E%3Crect x='250' y='92' width='20' height='68'/%3E %3Crect x='310' y='100' width='20' height='60'/%3E%3Crect x='370' y='78' width='20' height='82'/%3E %3Crect x='430' y='86' width='20' height='74'/%3E%3Crect x='490' y='62' width='20' height='98'/%3E %3Crect x='550' y='70' width='20' height='90'/%3E %3C/g%3E %3Cpolyline points='0,118 60,104 120,110 180,86 240,92 300,70 360,76 420,52 480,58 540,34 600,40' fill='none' stroke='%235ec4e4' stroke-opacity='.45' stroke-width='2'/%3E %3Cpolyline points='0,132 60,126 120,130 180,114 240,118 300,100 360,106 420,88 480,92 540,74 600,78' fill='none' stroke='%23f2b134' stroke-opacity='.35' stroke-width='1.5' stroke-dasharray='5 4'/%3E %3Cg fill='%23f2b134' fill-opacity='.7'%3E %3Ccircle cx='180' cy='86' r='3'/%3E%3Ccircle cx='300' cy='70' r='3'/%3E%3Ccircle cx='420' cy='52' r='3'/%3E%3Ccircle cx='540' cy='34' r='3'/%3E %3C/g%3E %3C/svg%3E") right center / auto 100% no-repeat,
+    var(--navy);
+  padding-bottom: calc(clamp(1.5em, 4vw, 1.75em) + 14px);
+}
+
+/* Footer: navy with waves along the top edge */
+body > footer.sea-footer {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 30' preserveAspectRatio='none'%3E %3Cpath d='M0 16 C150 28 250 4 400 16 S650 28 800 16 S1050 4 1200 16 V0 H0 Z' fill='%235ec4e4' fill-opacity='.22'/%3E %3Cpath d='M0 10 C150 0 250 20 400 10 S650 0 800 10 S1050 20 1200 10 V0 H0 Z' fill='%235ec4e4' fill-opacity='.4'/%3E %3C/svg%3E") top / 100% 22px no-repeat,
+    var(--navy);
+  color: #c9d6e3;
+  font-size: .9em;
+  padding-top: calc(clamp(1.5em, 4vw, 1.75em) + 10px);
+}
+
+/* A small container ship sailing across the waves */
+.ship {
+  position: absolute;
+  bottom: 4px;
+  left: -90px;
+  width: 84px;
+  pointer-events: none;
+  animation: sail 45s linear infinite;
+}
+
+.ship svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  animation: bob 3s ease-in-out infinite;
+}
+
+@keyframes sail {
+  from { left: -90px; }
+  to { left: 100%; }
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(2px) rotate(-1deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ship { animation: none; left: auto; right: 12%; }
+  .ship svg { animation: none; }
+}
+
+/* Ocean-blue links and list markers */
+article a {
+  color: var(--ocean);
+}
+
+article li::marker {
+  color: var(--ocean);
+}
+
+/* Three small containers under each section heading */
+article h2::after {
+  content: "";
+  display: block;
+  width: 42px;
+  height: 6px;
+  margin-top: 6px;
+  border-radius: 1px;
+  background: linear-gradient(90deg,
+    var(--box-orange) 0 30%, transparent 30% 35%,
+    var(--box-teal) 35% 65%, transparent 65% 70%,
+    var(--box-yellow) 70% 100%);
+}

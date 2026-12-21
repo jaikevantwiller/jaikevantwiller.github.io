@@ -9,9 +9,37 @@
   {% endunless %}
   {% include menu.html menu=site.navigation %}
   {% include menu.html menu=site.external %}
+  <div class="ship" aria-hidden="true">
+    <svg viewBox="0 0 120 50" xmlns="http://www.w3.org/2000/svg">
+      <rect x="37" y="4" width="10" height="8" fill="#d94f4f"/>
+      <rect x="48" y="4" width="10" height="8" fill="#3c7dd9"/>
+      <rect x="59" y="4" width="10" height="8" fill="#e8743b"/>
+      <rect x="26" y="13" width="10" height="8" fill="#1f9bbf"/>
+      <rect x="37" y="13" width="10" height="8" fill="#f2b134"/>
+      <rect x="48" y="13" width="10" height="8" fill="#2fa38a"/>
+      <rect x="59" y="13" width="10" height="8" fill="#e8743b"/>
+      <rect x="70" y="13" width="10" height="8" fill="#3c7dd9"/>
+      <rect x="26" y="22" width="10" height="8" fill="#e8743b"/>
+      <rect x="37" y="22" width="10" height="8" fill="#1f9bbf"/>
+      <rect x="48" y="22" width="10" height="8" fill="#f2b134"/>
+      <rect x="59" y="22" width="10" height="8" fill="#d94f4f"/>
+      <rect x="70" y="22" width="10" height="8" fill="#3c7dd9"/>
+      <rect x="81" y="22" width="10" height="8" fill="#2fa38a"/>
+      <rect x="92" y="22" width="10" height="8" fill="#f2b134"/>
+      <rect x="11" y="3" width="6" height="6" fill="#e8743b"/>
+      <rect x="8" y="8" width="14" height="22" fill="#eef3f7"/>
+      <rect x="9" y="11" width="12" height="3" fill="#0c2340"/>
+      <polygon points="2,30 112,30 118,31 108,44 10,44" fill="#eef3f7"/>
+      <polygon points="6,39 113,39 108,44 10,44" fill="#c94f3d"/>
+    </svg>
+  </div>
 </header>
 
 {{ content }}
+
+<footer class="sea-footer">
+  <div>&copy; {{ site.time | date: "%Y" }} {{ site.author }}</div>
+</footer>
 
 {%- if site.footer -%}
 <footer class="hover">
