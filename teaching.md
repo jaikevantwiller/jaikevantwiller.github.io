@@ -11,7 +11,7 @@ I teach machine learning and reinforcement learning at the [IT University of Cop
 - **Advanced Topics in Machine Learning** (PhD), 2026. Co-organized 12 weekly sessions in which PhD students present and discuss recent machine learning papers.
 
 ## Supervised projects
-Since 2022, I have supervised 15 BSc and MSc projects and theses, 9 of them with industry partners, on topics ranging from liner shipping and vessel energy efficiency to predictive maintenance and machine learning for retail and sports analytics. One BSc thesis led to an [ICCL 2022 paper](https://doi.org/10.1007/978-3-031-16579-5_5).
+Since 2022, I have supervised 15 BSc and MSc projects and theses, 9 of them with industry partners, on topics ranging from liner shipping and vessel energy efficiency to predictive maintenance and machine learning for retail and sports analytics. One BSc thesis led to an [_ICCL 2022_ paper](https://doi.org/10.1007/978-3-031-16579-5_5).
 
 ## Want to do a project with me?
 I supervise BSc and MSc research projects and theses in AI, operations research, and AI4OR, especially on planning under uncertainty, reinforcement learning, combinatorial optimization, and maritime logistics. Write an email to [jaiv@itu.dk](mailto:jaiv@itu.dk) and include:
